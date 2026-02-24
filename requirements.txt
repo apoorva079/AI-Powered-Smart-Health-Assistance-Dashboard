@@ -1,0 +1,6 @@
+streamlit
+python-dotenv
+pillow
+plotly
+pandas
+groq
